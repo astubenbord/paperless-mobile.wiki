@@ -1,0 +1,2 @@
+### Why are certain routes not shown for some of my users?
+This most likely has to do with missing user permissions. For instance, displaying the inbox requires your user to be allowed to view tags and documents. If your user cannot view tags, the app has no way of knowing whether a tag id is an inbox tag or not, thus the inbox cannot work.
